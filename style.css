@@ -1,0 +1,105 @@
+nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin-right: 100px;
+}
+#imageMain{
+    /* object-fit: cover; */
+    width:100%;  
+}
+#logo{
+    font-size: 40px;
+}
+*{
+    margin: 0px;
+    padding: 0%;
+}
+#guy{
+    height: 100vh;
+    width: 100%;
+}
+#leaf{
+    height: 600px;
+    width: 200px;
+    display: block;
+
+}
+.main{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.leaf-box{
+    position: relative;
+   width: 50%;
+   height: 100%;
+   background-color: black;
+   display: flex;
+   /* flex-direction: column; */
+   justify-content: center;
+   align-items: center;
+   color: white;
+   /* text-align: center; */
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100vh;
+    /* padding: 170px 70px ; */
+    font-size: 25px;
+    text-align: justify;
+
+}
+.leaf-box h1{
+    z-index: 70;
+    font-size: 100px;
+    position: absolute;
+    top: 41%;
+    left: 25%;
+    font-weight: 900;
+}
+
+.container{
+    display: flex;
+    padding: 20px;
+    /* width: 100vw; */
+    padding: 20px;
+}
+.container div{
+    flex: 1;
+    padding: 60px;
+    text-align: justify;
+}
+footer div a{
+    color: black;
+    text-decoration: none;
+}
+.text p{
+        font-family: "merivaregular";
+        font-size: 24px;
+        line-height: 1.2;
+        text-align: justify;
+        padding-bottom: 40px; 
+}
+.para{
+    padding: 170px 100px;
+}
+.text-icon{
+    padding-left: 120px;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
